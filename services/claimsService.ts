@@ -1,0 +1,1 @@
+import {apiClient} from './apiClient';export const claimsService={getClaims:()=>apiClient('/claims'),getClaim:(id:string)=>apiClient(`/claims/${id}`),createClaim:(d:{description:string})=>apiClient('/claims',{method:'POST',body:JSON.stringify(d)})};

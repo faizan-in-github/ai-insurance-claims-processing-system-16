@@ -1,0 +1,1 @@
+import {ClaimReviewPanel} from '@/components/claims/ClaimReviewPanel';export default function Page({params}:{params:{id:string}}){return <main><ClaimReviewPanel claimId={params.id}/></main>; }

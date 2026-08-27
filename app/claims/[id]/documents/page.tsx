@@ -1,0 +1,1 @@
+import {DocumentManager} from '@/components/documents/DocumentManager';export default function Page({params}:{params:{id:string}}){return <main><DocumentManager claimId={params.id}/></main>; }

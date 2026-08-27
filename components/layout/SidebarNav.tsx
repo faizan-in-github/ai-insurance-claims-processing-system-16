@@ -1,0 +1,1 @@
+import Link from 'next/link';export function SidebarNav(){return <nav><Link href='/dashboard'>Dashboard</Link> <Link href='/claims'>Claims</Link> <Link href='/reports'>Reports</Link></nav>; }

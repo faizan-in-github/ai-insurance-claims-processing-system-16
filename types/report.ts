@@ -1,0 +1,1 @@
+export interface ReportSummary{id:string;name:string;}

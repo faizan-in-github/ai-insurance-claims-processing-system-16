@@ -1,0 +1,1 @@
+import {NotificationList} from '@/components/notifications/NotificationList';export default function Page(){return <main><h1>Notifications</h1><NotificationList/></main>; }

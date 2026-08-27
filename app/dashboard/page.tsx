@@ -1,0 +1,1 @@
+import {DashboardOverview} from '@/components/dashboard/DashboardOverview';export default function Page(){return <main><h1>Dashboard</h1><DashboardOverview/></main>; }

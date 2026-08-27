@@ -1,0 +1,1 @@
+import {DocumentUploadForm} from './DocumentUploadForm';import {DocumentList} from './DocumentList';export function DocumentManager({claimId}:{claimId:string}){return <div><DocumentUploadForm claimId={claimId}/><DocumentList claimId={claimId}/></div>; }

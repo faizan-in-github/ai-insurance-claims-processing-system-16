@@ -1,0 +1,1 @@
+import {KpiCard} from './KpiCard';export function DashboardOverview(){return <section><KpiCard title='Open Claims' value='0'/></section>; }

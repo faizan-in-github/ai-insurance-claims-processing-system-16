@@ -1,0 +1,1 @@
+"use client";export function DocumentUploadForm({claimId}:{claimId:string}){return <div><label>Upload</label><input type='file'/>{claimId}</div>; }

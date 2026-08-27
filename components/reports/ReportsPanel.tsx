@@ -1,0 +1,1 @@
+export function ReportsPanel(){return <div>Reports panel</div>; }

@@ -1,0 +1,1 @@
+import {ClaimsTable} from '@/components/claims/ClaimsTable';export default function Page(){return <main><h1>Claims</h1><ClaimsTable/></main>; }

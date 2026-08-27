@@ -1,0 +1,1 @@
+import {FraudAnalysisCard} from '@/components/claims/FraudAnalysisCard';export default function Page({params}:{params:{id:string}}){return <main><FraudAnalysisCard claimId={params.id}/></main>; }

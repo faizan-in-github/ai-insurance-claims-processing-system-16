@@ -1,0 +1,1 @@
+export interface ClaimDocument{id:string;name:string;claimId:string;}

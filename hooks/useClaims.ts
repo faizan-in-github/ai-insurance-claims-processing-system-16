@@ -1,0 +1,1 @@
+import {claimsService} from '@/services/claimsService';export function useClaims(){return {getClaims:claimsService.getClaims};}

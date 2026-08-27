@@ -1,0 +1,1 @@
+"use client";export function ClaimReviewPanel({claimId}:{claimId:string}){return <div><button>Approve</button><button>Reject</button> {claimId}</div>; }

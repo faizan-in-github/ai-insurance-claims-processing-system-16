@@ -1,0 +1,1 @@
+import {apiClient} from './apiClient';export const authService={login:(data:{email:string,password:string})=>apiClient('/auth/login',{method:'POST',body:JSON.stringify(data)})};

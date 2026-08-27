@@ -1,0 +1,1 @@
+export function ClaimDetails({claimId}:{claimId:string}){return <div>Claim {claimId}</div>; }

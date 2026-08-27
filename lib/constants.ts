@@ -1,0 +1,1 @@
+export const USER_ROLES=['customer','claims_officer','fraud_analyst','administrator'] as const;

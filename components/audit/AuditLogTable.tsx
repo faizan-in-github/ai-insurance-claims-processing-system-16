@@ -1,0 +1,1 @@
+export function AuditLogTable(){return <div>Audit logs</div>; }

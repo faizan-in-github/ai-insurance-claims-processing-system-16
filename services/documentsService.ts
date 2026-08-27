@@ -1,0 +1,1 @@
+export const documentsService={uploadDocument:(id:string,file:File)=>{const f=new FormData();f.append('file',file);return fetch(`${process.env.NEXT_PUBLIC_API_BASE_URL}/claims/${id}/documents`,{method:'POST',body:f});}};

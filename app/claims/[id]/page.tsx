@@ -1,0 +1,1 @@
+import {ClaimDetails} from '@/components/claims/ClaimDetails';export default function Page({params}:{params:{id:string}}){return <main><ClaimDetails claimId={params.id}/></main>; }

@@ -1,0 +1,1 @@
+export function ClaimsTable(){return <div>Claims list</div>; }

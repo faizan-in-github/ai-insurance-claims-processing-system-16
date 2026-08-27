@@ -1,0 +1,1 @@
+import {SidebarNav} from './SidebarNav';export function AppShell({children}:{children:React.ReactNode}){return <div style={{display:'flex'}}><SidebarNav/><div style={{flex:1}}>{children}</div></div>; }

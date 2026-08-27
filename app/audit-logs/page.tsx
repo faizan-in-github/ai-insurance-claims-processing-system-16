@@ -1,0 +1,1 @@
+import {AuditLogTable} from '@/components/audit/AuditLogTable';export default function Page(){return <main><h1>Audit Logs</h1><AuditLogTable/></main>; }

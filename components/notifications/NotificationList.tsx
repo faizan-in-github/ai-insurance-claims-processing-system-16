@@ -1,0 +1,1 @@
+export function NotificationList(){return <div>No notifications</div>; }

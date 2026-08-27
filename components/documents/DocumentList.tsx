@@ -1,0 +1,1 @@
+export function DocumentList({claimId}:{claimId:string}){return <div>Documents for {claimId}</div>; }

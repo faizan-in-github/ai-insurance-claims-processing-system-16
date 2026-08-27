@@ -1,0 +1,1 @@
+export interface Claim{id:string;description:string;status:string;}

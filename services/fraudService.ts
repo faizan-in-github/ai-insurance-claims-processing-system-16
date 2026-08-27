@@ -1,0 +1,1 @@
+import {apiClient} from './apiClient';export const fraudService={getFraud:(id:string)=>apiClient(`/claims/${id}/fraud-analysis`)};

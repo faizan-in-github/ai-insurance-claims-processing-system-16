@@ -1,0 +1,1 @@
+import {ClaimForm} from '@/components/claims/ClaimForm';export default function Page(){return <main><h1>Submit Claim</h1><ClaimForm/></main>; }

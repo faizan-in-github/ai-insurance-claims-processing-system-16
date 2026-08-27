@@ -1,0 +1,1 @@
+export function FraudAnalysisCard({claimId}:{claimId:string}){return <div>Fraud analysis for {claimId}</div>; }

@@ -1,0 +1,1 @@
+"use client";export function ClaimForm(){return <form><textarea placeholder='Describe claim'/><button>Submit</button></form>; }
